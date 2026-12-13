@@ -11,14 +11,14 @@
       "alt": "Factory Sim i3X Packaging Line Package: the Fuuz package for the i3X packaging line (CESMII i3X) simulator"
     },
     "description": [
-      "Part 2 of 2. This Fuuz package connects your tenant to the i3X packaging line (CESMII i3X) simulator, which is Part 1 (the Factory Sim i3X Packaging Line listing) and runs in Docker on your own computer. It adds 3 devices, 1 device subscription, 5 data flows and 1 screen, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
+      "Part 2 of 2. This Fuuz package connects your tenant to the i3X packaging line (CESMII i3X) simulator, which is Part 1 (the Factory Sim i3X Packaging Line listing) and runs in Docker on your own computer. It adds 3 devices, 6 data flows and 1 screen, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
       "The simulator: a CESMII i3X 1.0 server over a bottling and packaging line. Use it for contextualized data from an i3X platform: types, hierarchy, relationships.",
       "Order of install: the Factory Simulation Suite once (installer, launch panel, gateway), then the simulator from the launch panel, pair the gateway with your tenant once, then this package into the same tenant."
     ],
     "highlights": [
       {
         "title": "Ready-made devices on sims-gateway",
-        "body": "3 devices, 1 device subscription, 5 data flows and 1 screen, already pointed at the simulator's ports on the suite's device gateway."
+        "body": "3 devices, 6 data flows and 1 screen, already pointed at the simulator's ports on the suite's device gateway."
       },
       {
         "title": "A live dashboard",
@@ -64,7 +64,7 @@
         "image": ""
       },
       {
-        "text": "Install this package (Plant Sim i3X Packaging Line@1.1.3.fuuz) into the same tenant.",
+        "text": "Install this package (Plant Sim i3X Packaging Line@1.1.4.fuuz) into the same tenant.",
         "image": ""
       },
       {
